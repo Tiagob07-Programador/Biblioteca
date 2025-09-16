@@ -8,7 +8,7 @@ import { Book } from './books.model';
   providedIn: 'root'
 })
 export class BooksService {
-  apiUrl = "http://localhost:4200/cadastrar";
+  apiUrl = "http://localhost:3000/Books";
   
   constructor(private http: HttpClient) { }
 

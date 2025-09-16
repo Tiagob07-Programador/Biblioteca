@@ -2,25 +2,30 @@
   "Books": [
     {
       "id": 1,
-      "name": "O Senhor dos Anéis",
-      "description": "Uma épica aventura na Terra-média.",
-      "author": "J.R.R. Tolkien",
-      "year": 1954
+      "name": "Clean Code",
+      "description": "Um guia de boas práticas de programação",
+      "price": 79.9,
+      "ano": 2008,
+      "autor": "Robert C. Martin",
+      "editora": "Alta Books"
     },
     {
       "id": 2,
-      "name": "1984",
-      "description": "Um romance distópico sobre vigilância e totalitarismo.",
-      "author": "George Orwell",
-      "year": 1949
+      "name": "",
+      "description": "",
+      "price": "",
+      "ano": "",
+      "autor": "",
+      "editora": ""
     },
     {
       "id": 3,
-      "name": "Dom Casmurro",
-      "description": "Um clássico da literatura brasileira que explora temas de amor e ciúme.",
-      "author": "Machado de Assis",
-      "year": 1899
+      "name": "tia",
+      "description": "da",
+      "price": "45.60",
+      "ano": "2011",
+      "autor": "dsa",
+      "editora": "Books90"
     }
   ]
-  
 }

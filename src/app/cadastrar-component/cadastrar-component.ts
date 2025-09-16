@@ -11,6 +11,9 @@ import { FormBuilder, FormGroup } from '@angular/forms';
   styleUrl: './cadastrar-component.css'
 })
 export class CadastrarComponent implements OnInit {
+onSubmit() {
+throw new Error('Method not implemented.');
+}
   books: Book[] = [];
   FormBookGroup: FormGroup;
   constructor(private formBuilder: FormBuilder, private service: BooksService, private http: HttpClient) {
@@ -31,6 +34,14 @@ export class CadastrarComponent implements OnInit {
               next: json => this.books = json
           }
       );
+  }
+  save() {
+    this.service.save(this.FormBookGroup.value).subscribe({
+      next: json => {
+        this.books.push(json);
+        this.FormBookGroup.reset();
+      }
+    });
   }
 
 }
